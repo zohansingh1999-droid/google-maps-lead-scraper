@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+*_result.csv
+*_linkedin.csv
+*_instagram.csv
+build/
+dist/
+*.zip
+OWNER_GUIDE.txt
